@@ -1,0 +1,4 @@
+// hello.js - my first program
+console.log("hello!");
+console.log("my name is nia");
+console.log("By the end of the year i will know JavaScript basics.");
